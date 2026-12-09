@@ -15,4 +15,11 @@ public class Rueda{
         }
         this.diametro = diametro;
     }
+
+    @Override
+    public String toString() {
+        return "Rueda{" +
+                "diametro=" + diametro +
+                '}';
+    }
 }

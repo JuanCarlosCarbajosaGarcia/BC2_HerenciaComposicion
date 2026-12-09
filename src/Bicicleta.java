@@ -16,4 +16,13 @@ public class Bicicleta {
     public void setMarca(String marca) {
         this.marca = marca;
     }
+
+    @Override
+    public String toString() {
+        return "Bicicleta{" +
+                "marca='" + marca + '\'' +
+                ", delantera=" + delantera +
+                ", trasera=" + trasera +
+                '}';
+    }
 }
